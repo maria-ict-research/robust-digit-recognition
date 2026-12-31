@@ -139,3 +139,7 @@ Install dependencies:
 
 ```bash
 py -m pip install -r requirements.txt
+
+## AI Use Disclosure
+
+AI tools were used to assist with code generation, implementation guidance, debugging, and documentation. The project was executed locally, and the reported experimental results were obtained from the local execution.
